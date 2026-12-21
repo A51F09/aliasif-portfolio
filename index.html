@@ -601,28 +601,11 @@
       <div class="card-grid stacked">
 
         <article class="card">
-          <h3>Distinct Leg Muscle Activation Patterns Across Body Lean Directions</h3>
-          <p class="card-subtitle">University of Colorado Boulder — STEM Research Experience 2026</p>
-          <p>A unique study bridging neurophysiology and computer science, as well as exposure to Machine Learning. EMG signals in the Tibialis Anterior and Gastrocnemius muscles were recorded as participants leaned in various directions. After exporting the activity, Python was used in Jupyter to interpret the signals and calculate which muscle activated more during the leans.</p>
-          <p class="poster-gallery-label">Gallery</p>
-          <div class="poster-gallery">
-            <img class="zoomable" data-group="cu-boulder" src="images/poster_cu.png" alt="Research poster: Distinct Leg Muscle Activation Patterns Across Body Lean Directions" loading="lazy">
-            <img class="zoomable" data-group="cu-boulder" src="images/cu_gallery_1.png" alt="Ali Asif with research team, holding award certificates at the symposium" loading="lazy">
-            <img class="zoomable" data-group="cu-boulder" src="images/cu_gallery_2.png" alt="Ali Asif presenting the research poster to a visitor" loading="lazy">
-            <img class="zoomable" data-group="cu-boulder" src="images/cu_gallery_3.png" alt="Ali Asif with the full research team group photo" loading="lazy">
-            <img class="zoomable" data-group="cu-boulder" src="images/gallery_cu_audience.png" alt="CU Symposium audience engagement" loading="lazy">
-            <img class="zoomable" data-group="cu-boulder" src="images/gallery_cu_team.png" alt="Fellow research students at CU Boulder" loading="lazy">
-          </div>
-          <div class="card-links">
-            <a href="https://scholar.colorado.edu/concern/presentations/fx719p38s" target="_blank" rel="noopener noreferrer">View Publication →</a>
-            <a href="https://github.com/A51F09/EMG-python-study" target="_blank" rel="noopener noreferrer">GitHub Repo →</a>
-          </div>
-        </article>
-
-        <article class="card">
           <h3>Comparing NISQ-Era Quantum Chip Architectures in Noisy Simulation of Grover's Algorithm</h3>
           <p class="card-subtitle">Arapahoe Community College — Independent Research</p>
-          <p>This study investigates how noise in Noisy Intermediate-Scale Quantum (NISQ) systems affects the performance of Grover's algorithm, and whether that effect differs across qubit architectures. Using Qiskit Aer on Google Colab, a 3-qubit Grover's circuit was run across noiseless, trapped-ion, and neutral-atom simulation environments over five trials each. The trapped-ion model stayed within about 1% of the noiseless baseline, while the neutral-atom model's success rate dropped to roughly 40%, showing that noise resilience depends heavily on the underlying hardware.</p>
+          <p><strong>Abstract:</strong> This study examines how noise in NISQ systems affects the success rate of Grover's search algorithm, and whether this is different across different qubit architectures. Using Qiskit Aer on Colab, three simulation environments were constructed: a noiseless baseline, a trapped-ion architecture based on Quantinuum's hardware, and a neutral-atom architecture based on Atom Computing's hardware. The algorithm was implemented in a 3-qubit circuit targeting the state |111⟩. Each environment ran across 5 trials with randomized seeds. Results showed that the noiseless environment theoretically succeeded 78.9% of the time across each trial, and the trapped-ion environment succeeded 77.9% of the time. The neutral-atom environment saw a significantly lower success rate at 40.2%. These findings demonstrate that noise degrades quantum algorithm output in a measurable way. The extent of degradation is directly tied to the physical characteristics of the underlying qubit architecture.</p>
+          <p><strong>Methods:</strong> Google Colab was used as the development platform, with Qiskit Aer handling circuit simulations. The three environments that were tested were a noiseless baseline, a trapped-ion noisy model, and a neutral-atom noisy model. Each ran the same Grover's algorithm circuit under the same conditions, with only the noise type changing. The noiseless model represented ideal hardware with no errors. The trapped-ion model used long coherence times and stable gate operations to reflect real-world trapped-ion systems. In contrast, the neutral atom model had shorter coherence times, slower operations, and additional depolarizing errors, making it significantly noisier. Grover's algorithm followed the standard steps of superposition, marking its target, and amplifying its probability.</p>
+          <p><strong>Conclusion:</strong> Noise degrades Grover's algorithm output in a measurable and consistent way. The neutral-atom simulation saw correct measurement rates drop to roughly 40% due to shorter coherence times and noisier gate operations. The trapped-ion system maintained performance within 1% of the noiseless environment, due to long coherence times and low gate error rates. These findings held consistently across each independent trial. The path forward in quantum computing isn't just about adding more qubits. Controlling noise and decoherence enough for algorithms like Grover's to deliver on their theoretical promise requires significantly improved hardware or the implementation of quantum error correction.</p>
           <div class="poster-gallery">
             <div class="gallery-group-item">
               <span class="poster-gallery-label">Gallery</span>
@@ -640,6 +623,25 @@
           </div>
           <div class="card-links">
             <a href="https://github.com/A51F09/grover-nisq-noise-study" target="_blank" rel="noopener noreferrer">GitHub Repo →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Distinct Leg Muscle Activation Patterns Across Body Lean Directions</h3>
+          <p class="card-subtitle">University of Colorado Boulder — STEM Research Experience 2026</p>
+          <p>A unique study bridging neurophysiology and computer science, as well as exposure to Machine Learning. EMG signals in the Tibialis Anterior and Gastrocnemius muscles were recorded as participants leaned in various directions. After exporting the activity, Python was used in Jupyter to interpret the signals and calculate which muscle activated more during the leans.</p>
+          <p class="poster-gallery-label">Gallery</p>
+          <div class="poster-gallery">
+            <img class="zoomable" data-group="cu-boulder" src="images/poster_cu.png" alt="Research poster: Distinct Leg Muscle Activation Patterns Across Body Lean Directions" loading="lazy">
+            <img class="zoomable" data-group="cu-boulder" src="images/cu_gallery_1.png" alt="Ali Asif with research team, holding award certificates at the symposium" loading="lazy">
+            <img class="zoomable" data-group="cu-boulder" src="images/cu_gallery_2.png" alt="Ali Asif presenting the research poster to a visitor" loading="lazy">
+            <img class="zoomable" data-group="cu-boulder" src="images/cu_gallery_3.png" alt="Ali Asif with the full research team group photo" loading="lazy">
+            <img class="zoomable" data-group="cu-boulder" src="images/gallery_cu_audience.png" alt="CU Symposium audience engagement" loading="lazy">
+            <img class="zoomable" data-group="cu-boulder" src="images/gallery_cu_team.png" alt="Fellow research students at CU Boulder" loading="lazy">
+          </div>
+          <div class="card-links">
+            <a href="https://scholar.colorado.edu/concern/presentations/fx719p38s" target="_blank" rel="noopener noreferrer">View Publication →</a>
+            <a href="https://github.com/A51F09/EMG-python-study" target="_blank" rel="noopener noreferrer">GitHub Repo →</a>
           </div>
         </article>
 
